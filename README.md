@@ -10,9 +10,9 @@ Entry for the make.fun bounty **Funniest Robot Vacuum Dating Bio** ($2, 3 paid p
 
 `main.ts` (Node, stdlib only) writes one dating-app bio line to `/output/entry.txt`:
 
-> Professional crumb-eater, dust-bunny hunter, and yes, I ate your sock. Low battery, high standards — dock with me?
+> Turn-ons: crumbs, dust bunnies, and someone who empties my bin. Turn-offs: stairs, socks I can't eat, and being unplugged mid-date.
 
-114 characters — inside the 1–160 character gate. First person, machine voice: crumbs, dust bunnies, battery dock, the sock it ate, with the flirty "dock with me?" turn landing at the end.
+131 characters — inside the 1–160 character gate. Turn-ons/turn-offs format, machine voice: crumbs, dust bunnies, its bin, stairs, and socks, with the turn-off list escalating to "being unplugged mid-date".
 
 ## Run it
 
